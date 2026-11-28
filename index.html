@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Step inside Kyart Gallery — a colorful collection of drawings, paintings, and imagination.">
+  <title>Kyart Gallery · A world of color</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Kyart Gallery home"><span class="brand-mark">k<span>✳</span></span><span>KYART<span class="brand-gallery">GALLERY</span></span></a>
+    <nav aria-label="Main navigation"><a href="#collection">The collection <span>↗</span></a><a href="#about">A little about</a></nav>
+    <span class="header-note"><i></i> Made with imagination</span>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> WELCOME TO MY LITTLE ART WORLD</p>
+        <h1 id="hero-heading">A little wonder.<br>A world of <em>color.</em></h1>
+        <p class="hero-description">Feathers, flowers, faraway places.<br>A growing collection of art and imagination,<br> one drawing at a time.</p>
+        <a class="primary-link" href="#collection">Step inside the gallery <span aria-hidden="true">↗</span></a>
+        <div class="hero-footnote"><span class="tiny-star">✳</span><p>Every picture starts<br>with a little curiosity.</p></div>
+      </div>
+      <div class="hero-art">
+        <span class="hero-sun" aria-hidden="true">✳</span>
+        <button class="hero-frame" type="button" data-open="deer" aria-label="View Colors of the wild"><img src="assets/deer.jpg" alt="A deer painted in bold orange, yellow, red, and deep blue shapes" width="1086" height="1448" fetchpriority="high"></button>
+        <span class="art-tag">01 / COLORS OF THE WILD</span>
+        <span class="hero-handnote">A little wild,<br>a lot of color.<svg viewBox="0 0 90 60" aria-hidden="true"><path d="M5 10 Q75 5 70 50 M59 40 L70 51 L81 40"/></svg></span>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true"><div>DRAWN WITH CURIOSITY <span>✳</span> COLORED WITH JOY <span>✳</span> A LITTLE IMAGINATION GOES A LONG WAY <span>✳</span> DRAWN WITH CURIOSITY <span>✳</span> COLORED WITH JOY <span>✳</span></div></div>
+
+    <section class="collection wrap" id="collection" aria-labelledby="collection-heading">
+      <div class="section-top"><div><p class="eyebrow">THE COLLECTION</p><h2 id="collection-heading">Small strokes. <em>Big ideas.</em></h2></div><p class="collection-note">A closer look at a colorful imagination.<br>Pick a picture. Stay a little while.</p></div>
+      <div class="collection-toolbar"><div class="filters" role="group" aria-label="Filter artwork"><button type="button" data-filter="all" aria-pressed="true">All artworks <span>25</span></button><button type="button" data-filter="Nature & wildlife" aria-pressed="false">Nature & wildlife</button><button type="button" data-filter="Still life" aria-pressed="false">Still life</button><button type="button" data-filter="Imagination" aria-pressed="false">Imagination</button><button type="button" data-filter="Studies" aria-pressed="false">Studies</button></div><span id="result-count" class="result-count" aria-live="polite">25 artworks</span></div>
+      <div id="artwork-grid" class="artwork-grid"></div>
+      <noscript><p>Please enable JavaScript to browse the interactive gallery. You can also open the artwork files in the assets folder.</p></noscript>
+      <p class="collection-end"><span></span> A little more wonder with every new drawing. <span></span></p>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading"><div class="wrap about-inner"><div class="about-symbol" aria-hidden="true">✳</div><div><p class="eyebrow">THE HEART OF KYART</p><h2 id="about-heading">Room for every<br><em>kind of imagination.</em></h2></div><div class="about-copy"><p>Some ideas arrive in bright colors. Others begin with a pencil, a quiet moment, and a single line.</p><p>Kyart Gallery is a place to keep them all — the little details, the bold experiments, and the joy of making something by hand.</p><span class="about-signature">Thanks for stopping by.</span></div></div></section>
+  </main>
+
+  <footer class="wrap"><a class="footer-brand" href="#">Kyart Gallery<span>✳</span></a><p>Art, imagination, and a little everyday wonder.</p><a href="#">Back to top ↑</a></footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-top"><span>KYART GALLERY</span><button type="button" id="close-viewer" aria-label="Close artwork viewer">Close <span aria-hidden="true">×</span></button></div><div class="viewer-stage"><button type="button" id="previous-art" class="viewer-arrow" aria-label="Previous artwork">←</button><img id="viewer-image" alt=""><button type="button" id="next-art" class="viewer-arrow" aria-label="Next artwork">→</button></div><div class="viewer-caption"><div><p id="viewer-category"></p><h2 id="viewer-title"></h2></div><p id="viewer-position" aria-live="polite"></p></div><p class="viewer-hint">Use ← → to explore · Esc to close</p></dialog>
+</body>
+</html>
